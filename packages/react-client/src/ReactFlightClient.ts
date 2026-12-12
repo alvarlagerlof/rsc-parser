@@ -1872,7 +1872,7 @@ export function processStringChunk(response: FlightResponse, chunk: string): voi
   response._rowID = rowID;
   response._rowTag = rowTag;
   response._rowLength = rowLength;
-}
+};
 
 function parseModel<T>(response: FlightResponse, json: UninitializedModel): T {
   return JSON.parse(json, response._fromJSON);

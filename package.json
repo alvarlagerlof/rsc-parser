@@ -17,6 +17,7 @@
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
     "format": "turbo run format",
+    "formatfix": "turbo run formatfix",
     "ci": "turbo run ci",
     "dev": "turbo run dev",
     "version": "changeset version && bash ./apply-version.sh",
