@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "eslint",
     "format": "prettier . --check --config ../../.prettierrc",
+    "formatfix": "prettier . --write --config ../../.prettierrc",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf .next"
   },
@@ -34,7 +35,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "turbo": "2.11.14",
     "typescript-eslint": "8.75.0"
   },

@@ -10,6 +10,7 @@
     "dev": "vite build --watch --mode development",
     "lint": "eslint",
     "format": "prettier . --check --config ../../.prettierrc",
+    "formatfix": "prettier . --write --config ../../.prettierrc",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf dist"
   },

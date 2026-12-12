@@ -17,6 +17,7 @@
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
     "format": "turbo run format",
+    "formatfix": "turbo run formatfix",
     "ci": "turbo run ci",
     "dev": "turbo run dev",
     "version": "changeset version && bash ./apply-version.sh",
@@ -27,7 +28,7 @@
   "devDependencies": {
     "@changesets/cli": "2.31.1",
     "knip": "6.55.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "turbo": "2.11.14"
   }
 }

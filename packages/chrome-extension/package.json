@@ -24,7 +24,7 @@
     "esbuild": "0.28.2",
     "eslint": "10.17.0",
     "postcss": "8.5.35",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "type-fest": "6.0.3",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
@@ -34,6 +34,7 @@
   "scripts": {
     "lint": "eslint",
     "format": "prettier . --check --config ../../.prettierrc",
+    "formatfix": "prettier . --write --config ../../.prettierrc",
     "typecheck": "tsc --noEmit",
     "dev": "vite build --mode development && vite dev",
     "build": "vite build && sed -i'.backup' 's| http://localhost:6020||g' dist/manifest.json && rm dist/manifest.json.backup",
