@@ -27,6 +27,10 @@
       "groupName": "storybook monorepo",
       "matchUpdateTypes": ["digest", "patch", "minor", "major"],
       "matchPackageNames": ["/^storybook$/", "/^@storybook/"]
+    },
+    {
+      "groupName": "Changesets",
+      "matchPackageNames": ["@changesets/cli", "changesets/action"]
     }
   ]
 }
