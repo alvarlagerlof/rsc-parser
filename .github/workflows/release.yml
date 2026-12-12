@@ -32,11 +32,11 @@ jobs:
         run: bun run ci
 
       - name: Create Release Pull Request
-        uses: changesets/action@v1.9.0
+        uses: changesets/action@v2.1.2
         id: changesets
         with:
-          version: bun run version
-          publish: bun run release
+          version-script: bun run version
+          publish-script: bun run release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
