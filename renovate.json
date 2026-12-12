@@ -2,6 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "timezone": "Europe/Stockholm",
   "rangeStrategy": "pin",
+  "semanticCommits": "enabled",
   "platformAutomerge": true,
   "schedule": ["every weekend"],
   "prHourlyLimit": 8,
