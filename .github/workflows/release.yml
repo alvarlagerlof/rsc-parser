@@ -32,7 +32,7 @@ jobs:
         run: bun run ci
 
       - name: Create Release Pull Request
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         id: changesets
         with:
           version-script: bun run version
