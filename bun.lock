@@ -46,7 +46,7 @@
         "react-error-boundary": "6.1.7",
       },
       "devDependencies": {
-        "@ariakit/react": "0.4.45",
+        "@ariakit/react": "0.4.46",
         "@eslint/js": "10.0.1",
         "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
@@ -71,7 +71,7 @@
       "name": "@rsc-parser/core",
       "version": "1.1.2",
       "dependencies": {
-        "@ariakit/react": "0.4.45",
+        "@ariakit/react": "0.4.46",
         "@rsc-parser/react-client": "workspace:^",
         "d3": "7.9.2",
         "react-error-boundary": "6.1.7",
@@ -175,7 +175,7 @@
       "name": "@rsc-parser/website",
       "version": "1.1.2",
       "dependencies": {
-        "@ariakit/react": "0.4.45",
+        "@ariakit/react": "0.4.46",
         "@rsc-parser/core": "workspace:*",
         "@tailwindcss/postcss": "4.3.5",
         "@types/node": "26.6.12",
@@ -207,19 +207,19 @@
 
     "@ampproject/remapping": ["@ampproject/remapping@2.3.0", "", { "dependencies": { "@jridgewell/gen-mapping": "^0.3.5", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw=="],
 
-    "@ariakit/components": ["@ariakit/components@0.1.17", "", { "dependencies": { "@ariakit/store": "0.1.13", "@ariakit/utils": "0.2.4" } }, "sha512-SVy/c+kVyL3NbYkXjnN4BeXjbSKx+J63c/Bkt+IMxEWvAaw2gy8Z7ep625yWWkK++tkkLU80Ro2cUCV+ICXITw=="],
+    "@ariakit/components": ["@ariakit/components@0.1.18", "", { "dependencies": { "@ariakit/store": "0.1.14", "@ariakit/utils": "0.2.5" } }, "sha512-vBs85HKU7+Xnp7pJdA3brLcFJlYtEdRUwIVxV9nPgIVlxZPEEfMQwBypkamllO33l1LcpRKxxYiTPwPuL0Faeg=="],
 
-    "@ariakit/react": ["@ariakit/react@0.4.45", "", { "dependencies": { "@ariakit/react-components": "0.8.0" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-cwTh/Qa2d1/+cMHwZ/w6/H43no0Xv9QIN55Q5RWrTID/4Xm1f9KUaDDoRd7qehm0CNjTOr9y+Ftkj542cXNG5w=="],
+    "@ariakit/react": ["@ariakit/react@0.4.46", "", { "dependencies": { "@ariakit/react-components": "0.8.1" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-NPrUzgoWzWAfaH3Zc+VRwonTxcYqVo4gj1WyboEwIkcrik3PfF9mp8q8Oaog8aINbe0Gf9P3XFuYgTF019u3og=="],
 
-    "@ariakit/react-components": ["@ariakit/react-components@0.8.0", "", { "dependencies": { "@ariakit/components": "0.1.17", "@ariakit/react-store": "0.1.15", "@ariakit/react-utils": "0.2.10", "@ariakit/store": "0.1.13", "@ariakit/utils": "0.2.4", "@floating-ui/dom": "^1.3.0", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-4ybCCAfqiXOxoLeg5Z/8kiQ5z8TMT8SHNt8xKjY2A6uOhEOQK2aNNFUEAY7tct5o2tsIUkaqRvY40IgdxPtQIw=="],
+    "@ariakit/react-components": ["@ariakit/react-components@0.8.1", "", { "dependencies": { "@ariakit/components": "0.1.18", "@ariakit/react-store": "0.1.16", "@ariakit/react-utils": "0.2.11", "@ariakit/store": "0.1.14", "@ariakit/utils": "0.2.5", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-PiSdx6XYpIHz6PEcw2VsE7VCzMQk/n1IiZdb9ssNdFl+/QV7geMKnpGfvWEcfKb6xdi1Gs1I3uIH/pT9p1sEVQ=="],
 
-    "@ariakit/react-store": ["@ariakit/react-store@0.1.15", "", { "dependencies": { "@ariakit/react-utils": "0.2.10", "@ariakit/store": "0.1.13", "@ariakit/utils": "0.2.4", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-wxGC9XDFzkzsliMYtn2Rpm/c9RvbvOJi0jzglYmsLAt0nh1uoTl600r5j009GCxOq4t3kUY8vRnRwHtVPAiNbQ=="],
+    "@ariakit/react-store": ["@ariakit/react-store@0.1.16", "", { "dependencies": { "@ariakit/react-utils": "0.2.11", "@ariakit/store": "0.1.14", "@ariakit/utils": "0.2.5", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-3g8NydCEZVx5gGAYyOsPp7BDlmTMqkbLFyPqXfWFjU5kxfHuMEYdGlghJiN3MgV4w4ON9u2wcmBjywNkPm3HAA=="],
 
-    "@ariakit/react-utils": ["@ariakit/react-utils@0.2.10", "", { "dependencies": { "@ariakit/store": "0.1.13", "@ariakit/utils": "0.2.4" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-ETc+7BAiEZGCxqlWI1mpB3AV1QhaM0e0og720XwfNsy0K5bStU85eU6ZvnBgi4FRsqIJjDdYJTeOZY4CjAc8pA=="],
+    "@ariakit/react-utils": ["@ariakit/react-utils@0.2.11", "", { "dependencies": { "@ariakit/store": "0.1.14", "@ariakit/utils": "0.2.5" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-j90Zjr0G1+GNvDfeqPAqsUrDSLeXd16RCW1itEbBHao4SLporNqv8H5BxZnS8zt66Ez/NUSdnmWTqWbDVS+geA=="],
 
-    "@ariakit/store": ["@ariakit/store@0.1.13", "", { "dependencies": { "@ariakit/utils": "0.2.4" } }, "sha512-4vAxWIdSkbht0P37202of2zAcw8T2PA6NQmfUiaLjpYMKRalJ+bG8lNSSmO/hvUUAQZoiJDs2lZas2PY3bRVGw=="],
+    "@ariakit/store": ["@ariakit/store@0.1.14", "", { "dependencies": { "@ariakit/utils": "0.2.5" } }, "sha512-NRuKklfl+3Sl8yURT8etNSQw72nmT5qYTx6K+9v0sL55AI8gRPx/zLI/X4qf993z1TcbWd6jRokU7/eIgBd/HA=="],
 
-    "@ariakit/utils": ["@ariakit/utils@0.2.4", "", {}, "sha512-mIeeLgWjkV7Qyq5hvrB075Bd8kA6/tJjG/YYrANfAATePSGv6CGTRw4jgNja2mDByRjbymB+xbcrbaSNAfWRuQ=="],
+    "@ariakit/utils": ["@ariakit/utils@0.2.5", "", {}, "sha512-niRVUmmvZysaU1T3PK8sokHKJgX8P2E4Z+T1k77IJK7pfI/sSi0p2S4qoGc+FmFtqtHwIv6X2j/qMuPn0IH70w=="],
 
     "@asamuzakjp/css-color": ["@asamuzakjp/css-color@3.2.0", "", { "dependencies": { "@csstools/css-calc": "^2.1.3", "@csstools/css-color-parser": "^3.0.9", "@csstools/css-parser-algorithms": "^3.0.4", "@csstools/css-tokenizer": "^3.0.3", "lru-cache": "^10.4.3" } }, "sha512-K1A6z8tS3XsmCMM86xoWdn7Fkdn9m6RSVtocUrJYIwZnFVkng/PvkEoWtOWmP+Scc6saYWHWZYbndEEXxl24jw=="],
 
@@ -418,12 +418,6 @@
     "@eslint/object-schema": ["@eslint/object-schema@3.0.5", "", {}, "sha512-vqTaUEgxzm+YDSdElad6PiRoX4t8VGDjCtt05zn4nU810UIx/uNEV7/lZJ6KwFThKZOzOxzXy48da+No7HZaMw=="],
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
-
-    "@floating-ui/core": ["@floating-ui/core@1.8.0", "", { "dependencies": { "@floating-ui/utils": "^0.2.12" } }, "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ=="],
-
-    "@floating-ui/dom": ["@floating-ui/dom@1.8.0", "", { "dependencies": { "@floating-ui/core": "^1.8.0", "@floating-ui/utils": "^0.2.12" } }, "sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg=="],
-
-    "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
